@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tourism Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Tourism Booking System</h1>
+    <p>Explore tour packages and book your trip easily.</p>
+
+    <h2>Available Packages</h2>
+    <ul>
+        <li>Ooty Trip - ₹3000</li>
+        <li>Goa Trip - ₹5000</li>
+        <li>Kodaikanal Trip - ₹3500</li>
+    </ul>
+
+    <h2>Book Now</h2>
+    <form onsubmit="bookTrip(event)">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="text" id="place" placeholder="Destination" required>
+        <button type="submit">Book</button>
+    </form>
+
+    <p id="message"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
